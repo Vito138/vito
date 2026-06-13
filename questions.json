@@ -1,0 +1,1892 @@
+[
+  {
+    "q": "Muammoli ta’lim yhnaltirilgan (L.V.Zankov, A.M.Matyushkin)…?",
+    "correct": "kognitiv strategiyalarni ishlab chiqishga",
+    "wrong": [
+      "o‘ziga xos (original) echimga",
+      "turli vazifalarni echish jarayonida o‘quvchilar tafakkurini bevosita rivojlantirishga",
+      "mustahkam bilim olishga"
+    ]
+  },
+  {
+    "q": "Oquv faoliyatini frontal (yoppasiga) tashkil qilish yhllari?",
+    "correct": "Ma’ruza, so‘rov, seminar",
+    "wrong": [
+      "so‘rov, yozma ish, ma’ruza",
+      "hamma javoblar to‘g‘ri.",
+      "ma’ruza, so‘rov, kuzatish"
+    ]
+  },
+  {
+    "q": "O‘quv vazifalarining boshqa vazifalardan farqi?",
+    "correct": "faoliyat subekti, ya’ni ta’lim oluvchini o‘zgartirish",
+    "wrong": [
+      "kishi tomonidan bilim, kunikma va malakalarning orttirilishi",
+      "to‘liqligi, umumlashganligi va ta’lim oluvchining o‘zlashtirish usuli",
+      "kishi tomonidan bilim, kunikma va malakalarning orttirilishi"
+    ]
+  },
+  {
+    "q": "O‘qish, o‘rganish va ta’lim orasidagi asosiy farqlari?",
+    "correct": "ta’lim to‘liq taraqqiyotni ta’minlaydi",
+    "wrong": [
+      "tashkil qilish usulida",
+      "motivlarida",
+      "anglanganlik darajasida"
+    ]
+  },
+  {
+    "q": "Ingliz olimi F.Bekon ta’lim taraqqiyot haqida qanday nazariyani ilgari surgan?",
+    "correct": "hamma javob noto‘g‘ri",
+    "wrong": [
+      "taraqqiyot ta’limga bog‘liq, shu bilan birga u odamning tabiiy rivojlanishi bilan ham aniqlanadi",
+      "taraqqiyot ta’limga bog‘liq emas",
+      "ta’lim to‘liq taraqqiyotni ta’minlaydi"
+    ]
+  },
+  {
+    "q": "Pedagogik psixologiyada qhllaniladigan metodlar?",
+    "correct": "o‘qitish va o‘qishning asosiy qonuniyatlari",
+    "wrong": [
+      "o‘qitish",
+      "kuzatish, suhbat, laboratoriya.",
+      "ong va faoliyat birligi"
+    ]
+  },
+  {
+    "q": "Pedagogik psixologiyada qhllaniladigan metodlarni tashkiliy, empirik, interpretatsiya va natijalarni qayta ishlash guruhlariga bhlib hrgangan olim?",
+    "correct": "Ananev B.",
+    "wrong": [
+      "Toshimov R.",
+      "g‘oziev E.",
+      "Freyd Z."
+    ]
+  },
+  {
+    "q": "Pedagogik psixologiyaning vazifalari?",
+    "correct": "ta’lim va tarbiya jarayonining psixologik qonuniyatlarini o‘rganish",
+    "wrong": [
+      "ta’lim va tarbiya jarayonini ilmiy-psixologik asosda tashkil qilish",
+      "shaxsni shakllantirish",
+      "ta’lim va tarbiya jarayonini takomillashtirish"
+    ]
+  },
+  {
+    "q": "SHaxs shakllanishiga ta’sir etuvchi omillarni belgilang.",
+    "correct": "1,2,3,4",
+    "wrong": [
+      "1,2,3",
+      "3,4",
+      "1,2"
+    ]
+  },
+  {
+    "q": "Pedagogik psixologiyaning predmeti?",
+    "correct": "ta’lim va tarbiya jarayonining psixologik asoslari",
+    "wrong": [
+      "o‘qish, o‘qitish, tarbiya va kasb tanlash",
+      "Ta’lim metodlarining psixologiya asoslari.",
+      "o‘qituvchining psixologiyasi"
+    ]
+  },
+  {
+    "q": "O‘qituvchining o‘quvchini, tarbiyalanuvchini ichki dunyosiga kira bilish, psixologik kuzatuvchanlik qobiliyati qanday turdagi pedagogik qobiliyat hisoblanadi?",
+    "correct": "Perseptiv qobiliyat.",
+    "wrong": [
+      "SHaxs bilan bog‘liq qobiliyat",
+      "Akademik qobiliyat",
+      "Didaktik qobiliyat"
+    ]
+  },
+  {
+    "q": "Pedagogik qobiliyatlarga nimalar kiradi?",
+    "correct": "Didaktik qobiliyatlar, akademik qobiliyatlar, perseptiv qobiliyatlar, nutk qobiliyati, tashkilotchilik qobiliyati, avtoritar qobiliyati, kommunikativ qobiliyati, pedagogik hayol, diqqatni taqsimlay olish qobiliyati",
+    "wrong": [
+      "O‘qituvchining kuzatuvchanligi, o‘z diqqat e’tiborini taqsimlay olishi, o‘ziga tanqidiy munosabatda bo‘lishi, pedagogik takt, nutqning emotsional ifodalanishi, kuzatuvchanligi, diqqat e’tiborini taqsimlay olish qobiliyati",
+      "Bolalarning asab psixik taraqqiyoti darajasini aniqlay bilishi; o‘quvchilarni to‘g‘ri tushunib, ularninig xulq-atvori sabablarini tushuntirishni bilishi.",
+      "Bolalarni yaxshi ko‘rishi, mehnatsevarlik, mehribonlik, kamtarlik, odamiylik, uddaburonlik, jamoat ishlarida faollik"
+    ]
+  },
+  {
+    "q": "Hqituvchining shaxsiy xislatlariga nimalar kiradi?",
+    "correct": "Bolalarni yaxshi ko‘rishi, mehnatsevar-lik, mehribonlik, kamtarlik, odamiylik, uddaburonlik, jamoat ishlarida faollik.",
+    "wrong": [
+      "O‘ziga tanqidiy munosabatda bo‘lishi, pedagogik takt, nutqning emotsional ifodalanishi, o‘zini yuqori baholash, empatiya.",
+      "Kuzatuvchanligi, diqqat e’tiborini taqsimlay olishi.",
+      "Bolalar jamoasini uyushtira bilishi, turli sharoitlarda bolalar jamoasini boshqara olish."
+    ]
+  },
+  {
+    "q": "Pedagogik faoliyatning quyidagi natijalaridan qaysi biri faoliyatning psixologik mahsuli hisoblanadi",
+    "correct": "O‘quvchi shaxsida o‘zini-o‘zi tarbiyalash istagining kuchaytirilishi",
+    "wrong": [
+      "Ochiq ko‘rgazmali dars mashg‘ulotining o‘tkazilishi",
+      "O‘quvchilarga adolatli baho qo‘yilishi.",
+      "O‘qitish metodikasining takomillash-tirilishi"
+    ]
+  },
+  {
+    "q": "Tarbiyaga berilgan quyidagi ta’riflarning qaysi biri uning mohiyatini aniq aks ettiradi",
+    "correct": "Tarbiya – shaxsda ijtimoiy ahamiyatli ehtiyojlarni shakllantirish jarayoni",
+    "wrong": [
+      "Tarbiya – shaxsni jamiyat hayotining turli sohalariga oid ilmiy ma’lumotlar bilan qurollantirish jarayoni",
+      "Tarbiya – shaxsning ilmiy dunyoqara-shini shakllash-tirish uchun tashkil etiladigan tizimli jarayon.",
+      "Tarbiya – atrof olamdagi voqea hodisalarni ratsional tushuntirish qobiliyatini shakllantirish jarayoni"
+    ]
+  },
+  {
+    "q": "O‘qituvchining o‘quvchi o‘zini-o‘zi tarbiyalashi jarayonidagi roli nimada",
+    "correct": "O‘qituvchi o‘quvchida o‘zini-o‘zi tarbiyalash va o‘zgartirish istagini uyg‘otadi",
+    "wrong": [
+      "O‘qituvchi o‘quvchining o‘zini-o‘zi tarbiyalash natijalarini baholaydi",
+      "O‘qituvchi o‘quvchining o‘zini-o‘zi tarbiyalash dasturini ishlab chiqadi.",
+      "O‘qituvchi o‘quvchining o‘zini-o‘zi tarbiyalash jarayonini boshqaradi"
+    ]
+  },
+  {
+    "q": "Mehnat tarbiya omiliga aylanishi uchun qanday talablar bajarilishi kerak",
+    "correct": "Mehnat o‘quvchiga qiziq va uning kuchiga loyiq bo‘lishi kerak",
+    "wrong": [
+      "Mehnat faqat individual amalga oshirilishi kerak.",
+      "Mehnat insonning o‘ziga foyda keltiradigan bo‘lishi kerak",
+      "Mehnat faoliyati doimiy ravishda tashqaridan boshqarilishi kerak"
+    ]
+  },
+  {
+    "q": "Qaytarishdan tashqari hquv materialini hzlashtirish vositasiga nima kiradi",
+    "correct": "Mashqlar",
+    "wrong": [
+      "Materialga nisbatan ustanovka",
+      "Material-ning emotsional xususiyat-lari.",
+      "Materialning hajmi"
+    ]
+  },
+  {
+    "q": "Mashq malakalarning shakllanishi va mustahkamlanishiga xizmat qilishi uchun qanday talablarga javob berish kerak",
+    "correct": "Mashqlar asta sekin murakkablashtirilishi lozim.",
+    "wrong": [
+      "Mashqlar maqsadini ularni bajarish davomida aniqlashtirish kerak",
+      "Mashqlar erkin ixtiyoriy tarzda bajarili-shiga imkoniyat berish kerak",
+      "Mashqlarni davomiy tanaffuslar bilan o‘tkazish zarur"
+    ]
+  },
+  {
+    "q": "Ta’lim jarayonida hqituvchi hquvchining avvalo hqituvchining qanday faolligini boshqarishi khzda tutiladi",
+    "correct": "Bilish sohasidagi faollik",
+    "wrong": [
+      "Ijtimoiy foydali faoliyatdagi faollik",
+      "SHaxslararo munosabatlardagi faollik",
+      "Jismoniy faollik."
+    ]
+  },
+  {
+    "q": "Inson ruhiyatining rivojlanish davrlarini aniqlash shu sohadagi ma’lumotlarni thplash va ilmiy tadqiq etishni psixologiyaning qaysi sohasi hrganadi",
+    "correct": "YOsh psixologiyasi",
+    "wrong": [
+      "Tibbiyot psixologi-yasi",
+      "Umumiy psixologiya",
+      "Ijtimoiy psixologiya"
+    ]
+  },
+  {
+    "q": "Tarbiyaga berilgan quyidagi ta’riflarning qaysi biri uning mohiyatini aniq aks ettiradi",
+    "correct": "Tarbiya – shaxsda ijtimoiy ahamiyatli ehtiyojlarni shakllantirish jarayoni",
+    "wrong": [
+      "Tarbiya – shaxsning ilmiy dunyoqarashini shakllash-tirish uchun tashkil etiladigan tizimli jarayon",
+      "Tarbiya – shaxsni jamiyat hayotining turli sohalariga oid ilmiy ma’lumotlar bilan qurollan-tirish jarayoni",
+      "Tarbiya – atrof olamdagi voqea hodisalarni ratsional tushuntirish qobiliyatini shakllantirish jarayoni"
+    ]
+  },
+  {
+    "q": "Agressiyaning quyidagi qaysi turi hsmirlik davrida qiz bolalarda hg‘il bolalarga nisbatan ayniqsa yuqori darajada bhlishi kuzatiladi",
+    "correct": "Bilvosita verbal agressiya.",
+    "wrong": [
+      "Bevosita verbal agressiya",
+      "Bilvosita jismoniy agressiya",
+      "Bevosita jismoniy agressiya"
+    ]
+  },
+  {
+    "q": "Pubertat davri qaysi yosh davriga thg‘ri keladi va bu davr qanday hodisa bilan tavsiflanadi",
+    "correct": "O‘smirlik davri, jinsiy etilishning ro‘y berishi",
+    "wrong": [
+      "Kichik maktab yoshi, o‘quv faoliyatida baho olish motivining ustunligi",
+      "Ilk o‘spirinlik, kasb tanlash muammosining hal qiluvchi bosqichga etishi.",
+      "O‘smirlik davri, mustaqillikka intilishning kuchayishi"
+    ]
+  },
+  {
+    "q": "Qaysi yosh davridan bola emotsiyalar ambivalentligi hodisasining mavjudligini tushuna boshlaydi",
+    "correct": "Kichik maktab yoshi davri",
+    "wrong": [
+      "Ilk bolalik davri",
+      "Maktabgacha yosh davri.",
+      "O‘smirlik davri"
+    ]
+  },
+  {
+    "q": "Tarbiyaga berilgan quyidagi ta’riflarning qaysi biri uning mohiyatini aniq aks ettiradi",
+    "correct": "Tarbiya – shaxsda ijtimoiy ahamiyatli ehtiyojlarni shakllantirish jarayoni",
+    "wrong": [
+      "Tarbiya – atrof olamdagi voqea hodisalarni ratsional tushuntirish qobiliyatini shakllantirish jarayoni",
+      "Tarbiya – shaxsni jamiyat hayotining turli sohalariga oid ilmiy ma’lumotlar bilan qurollan-tirish jarayoni",
+      "Tarbiya – shaxsning ilmiy dunyoqarashini shakllash-tirish uchun tashkil etiladigan tizimli jarayon"
+    ]
+  },
+  {
+    "q": "Inson ruhiyatining rivojlanish davrlarini aniqlash shu sohadagi ma’lumotlarni to‘plash va ilmiy tadqiq etishni psixologiyaning qaysi sohasi o‘rganadi",
+    "correct": "YOsh psixologiyasi",
+    "wrong": [
+      "Umumiy psixologiya",
+      "Ijtimoiy psixologiya",
+      "Tibbiyot psixologi-yasi"
+    ]
+  },
+  {
+    "q": "Maktabgacha yosh davrida bola shaxsida ro‘y beruvchi eng muhim o‘zgarish qaysi",
+    "correct": "Motivlarni bir-biriga bo‘ysundira olish qobiliyatining shakllanishi",
+    "wrong": [
+      "Qadriyatlar tizimining shakllanishi",
+      "Hissiyotlarni boshqarish qobiliyatining shakllanishi",
+      "O‘z-o‘ziga haqqoniy baho berish qobiliyati-ning shakllanishi"
+    ]
+  },
+  {
+    "q": "Shaxsning o‘smirlik yoshiga o‘tishda yuzaga keladigan asosiy qayta shakllanishi nimalardan iborat",
+    "correct": "Bunda gap shundaki, bolaning tasavvurlari o‘z bolaligi щag‘ida emas, balki o‘zining katta bo‘lganligini xis etishi, katta bo‘lishi va o‘zini katta deb hisoblashga intiladi.",
+    "wrong": [
+      "Negativizm, janjallik щolatlari, o‘zini bola deb щisoblashni istamasligi, faщm-farosatning o‘sganligida.",
+      "o‘ziga qarashida, o‘zini «Parvarish» qilishida, o‘zini bola deb hisoblashlarini istamasligida, o‘z imkoniyatlariga yuqori baho berishidadir",
+      "Mustaqillikka intilish, tevarak-atrofdagilarga nisbatan tang‘idiy munosabatlarda bo‘lishida, negativizm, janjallik щolatlari bo‘lishidadur."
+    ]
+  },
+  {
+    "q": "Kichik maktab yoshidagi o‘quvchi mehnatining psixologik xususiyatlari ko‘rsatilgan javobini aniqlang.",
+    "correct": "Mehnat kasbga xos asosiy malaka va ko‘nikmalarini shakllantiradi mehnatsevarlikni tarbiyalaydi.",
+    "wrong": [
+      "Mehnat harakat koordinatsiyalarini o‘stiradi, javobgarlik xissini shakllantiradi, mehnatsevarlikni tarbiyalaydi.",
+      "O‘z-o‘ziga xizmat qilish va o‘zini nazorat etishning dastlabki, elementar ko‘rinishini shakllantiradi.",
+      "Mehnat bu davrdagi asosiy etakchi faoliyat xisoblanadi."
+    ]
+  },
+  {
+    "q": "Inson shaxsining tarkib topishida maydonga kelgan birinchi oqim nima deb nomlanadi?",
+    "correct": "Biogenetik konsepsiya",
+    "wrong": [
+      "Kompileksiv konsepsiya",
+      "To‘g‘ri javob yo‘q",
+      "Sotsiogenetik oqim"
+    ]
+  },
+  {
+    "q": "U yoki bu psixik xususiyatlar va sifatlarning rivojlanishi uchun eng qulay sharoitlar bo‘lgan davrlar qanday nomlanadi?",
+    "correct": "taraqqiyotning eng yaqin zonasi",
+    "wrong": [
+      "rivojlanishning notekisligi",
+      "g) to‘g‘ri javob yo‘q",
+      "senzitiv"
+    ]
+  },
+  {
+    "q": "Kichik maktab yoshidagi bolaning muim xususiyatlaridan biri bu?",
+    "correct": "Unda o‘ziga xos extiyojlar mavjudligi",
+    "wrong": [
+      "O‘zidan katta yoshdagilarning gaplariga ishonmaslik",
+      "Qiziqqonlik",
+      "Qarama-qarshi jinsga nisbatan qizig‘ish"
+    ]
+  },
+  {
+    "q": "«Mazkur yoshdagi bolalar o‘z idroklarining anig‘ligi, rovonligi, sofligi, o‘tkirligi bilan boshg‘a yosh davrdagi insonlardan keskin farg‘ g‘iladi.» Ushbu tarif g‘aysi yoshdagi davrga xos?",
+    "correct": "ilk bolalik",
+    "wrong": [
+      "Go‘daklik",
+      "o‘spirinlik davri",
+      "kichik maktab yoshi"
+    ]
+  },
+  {
+    "q": "Mashq malakalarning shakllanishi va mustahkamlanishiga xizmat qilishi uchun qanday talablarga javob berish kerak",
+    "correct": "Mashqlar asta sekin murakkablashtirilishi lozim.",
+    "wrong": [
+      "Mashqlarni davomiy tanaffuslar bilan o‘tkazish zarur",
+      "Mashqlar erkin ixtiyoriy tarzda bajarili-shiga imkoniyat berish kerak",
+      "Mashqlar maqsadini ularni bajarish davomida aniqlashtirish kerak"
+    ]
+  },
+  {
+    "q": "Talabalik davri o‘spirinlikning ikkinchi bosg‘ichidan iborat bo‘ladi. U necha yosh?",
+    "correct": "19-23",
+    "wrong": [
+      "20-25",
+      "10-15",
+      "17-22"
+    ]
+  },
+  {
+    "q": "O‘spirin yoshining psixolgik xususiyatlari bilan boshg‘a yosh davridagi bolalar g‘aysi jixatlaridan farg‘ g‘iladi?",
+    "correct": "jismoniy xamda aqliy dunyo qarashi bilan",
+    "wrong": [
+      "a va b javoblar to‘g‘ri",
+      "fakat akliy faoliyati bilan farq qiladi",
+      "mexnat faoliyati va bilish jarayoni bilan"
+    ]
+  },
+  {
+    "q": "Amaliy qobiliyatga nimalar kiradi?",
+    "correct": "Qonstruktiv texnikaviy qobiliyat, boshqaruvchanlik, tashkilotchilik, pedagogik",
+    "wrong": [
+      "perseptiv qobiliyat",
+      "boshqaruvchanlik, tashkilotchilik",
+      "konstruktiv texnikaviy qobiliyat"
+    ]
+  },
+  {
+    "q": "O‘smirlar qobiliyatini rivojlantirishning muhim shartlari bu –",
+    "correct": "ta’limni jismoniy mehnat bilan qo‘shib olib borish",
+    "wrong": [
+      "fan va san’at sohasiga qiziqtirish",
+      "qo‘shimcha mashg‘ulotlar olib borish",
+      "obrazdan fikrga o‘tish"
+    ]
+  },
+  {
+    "q": "Amaliy qobiliyat",
+    "correct": "amaliy qobiliyat praktik aqlining yuksak darajada rivojlanganligini, fahm-farosatini, kuchli iroda va etuk kirishuvchanlikni hz ichiga oladi",
+    "wrong": [
+      "amaliy faoliyat tushuniladi.",
+      "o‘z qobiliyatini hisobga olish",
+      "konstruktiv texnikaviy qobiliyat"
+    ]
+  },
+  {
+    "q": "Ilmiy qobiliyat –",
+    "correct": "obstrakt, evristik fikrlashning yuksak rivojlangan bhlishini, og‘zaki-mantiqiy xotirani qat’iyat, sabr-toqatni talab etadi.",
+    "wrong": [
+      "ta’limni jismoniy mehnat bilan qo‘shib olib borish",
+      "o‘z navbatida mayda turlarga bo‘linadi.",
+      "tasvirlash, musiqa shaxsning maxsus taraqqiyotning belgilovchi faoliyatidir."
+    ]
+  },
+  {
+    "q": "Induktiv yhl deb nimaga aytiladi?",
+    "correct": "optimal so‘z asosida umumlashtirish",
+    "wrong": [
+      "texnik qobiliyat",
+      "etuk kirishuvchanlikni o‘z ichiga oladi",
+      "fahm-farosat o‘z ichiga oladi"
+    ]
+  },
+  {
+    "q": "Ta’limni individuallashtirishning ma’nosi shuki,…",
+    "correct": "u faqat ta’limga tayanadi",
+    "wrong": [
+      "o‘qituvchining psixologik xususiyatlariga tayanadi",
+      "o‘qituvchining psixofiziologik xususiyatlariga tayanadi",
+      "uqituvchining individual-psixologik xususiyatlariga tayanadi"
+    ]
+  },
+  {
+    "q": "Bolalar qobiliyatining rivojlanishi qanday belgilanadi?",
+    "correct": "qobiliyatning rivojlanishi bolaning o‘z faoliyatida",
+    "wrong": [
+      "oilaning moddiy-ma’naviy sharoitlari, bolalar bog‘chasi va maktabdagi tarbiya bolaning o‘z-o‘zini tarbiyalash bilan",
+      "oilaning moddiy va ma’naviy sharoitlari bilan",
+      "rolli o‘yinlar bajarilishida"
+    ]
+  },
+  {
+    "q": "Kobiliyat turlari:",
+    "correct": "oddiy va murakkab",
+    "wrong": [
+      "maxsus qobiliyatlar",
+      "umumiy va maxsus",
+      "xamma javoblar to‘g‘ri"
+    ]
+  },
+  {
+    "q": "Umumiy qobiliyat deganda…",
+    "correct": "muvafaqqiyatli ravishda bilim olishni ta’minlaydigan shaxsning yuksak intellektual taraqqiyoti tushuniladi.",
+    "wrong": [
+      "qobiliyatning rivojlanishi bolaning hz faoliyatida",
+      "boshqaruvchanlik, tashkilotchilik",
+      "amaliy faoliyat tushuniladi."
+    ]
+  },
+  {
+    "q": "Professional g‘oyaning shakllanishi",
+    "correct": "«O‘quvchilarni tushunish», «O‘z fanini bilish» hisoblanadi.",
+    "wrong": [
+      "o‘qituvchilar ahloqiy va professional sifatlarni aniq differensiatsiya qilmaydilar.",
+      "e’tiqod va ideallar muayyan dunyoqarash asosida hosil bo‘lish bilan birga dunyoqarashni shakllantiradi.",
+      "O‘z g‘oyalarini himoya qilishlarida namoyon bo‘ladi."
+    ]
+  },
+  {
+    "q": "O‘qituvchining professional g‘oyalari thg‘risida tadqiqot olib boruvchi tadqiqotchi?",
+    "correct": "Sergeeva L.A.",
+    "wrong": [
+      "Krupskaya N.K.",
+      "Gogolev V.N.",
+      "Leonteev A.N."
+    ]
+  },
+  {
+    "q": "O‘qituvchi shaxsi sifatlarining psixologik klassifikatsiyasi.",
+    "correct": "javoblarning barchasi to‘g‘ri.",
+    "wrong": [
+      "o‘qituvchidan ijodkorlikni, yuqori darajada bilim berishni, fikrlash stereoteplarini bartaraf etish va boshqalarni talab qiladi.",
+      "o‘qituvchilar ahloqiy va professional sifatlarni aniq differensiatsiya qilmaydilar.",
+      "o‘qituvchida shaxsiy sifatlarni shakllantirish uchun, hqituvchi mustaqil bilim olish jarayonida bularni hzida rivojlantirishi mumkin."
+    ]
+  },
+  {
+    "q": "Jazolash… ?",
+    "correct": "ma’lum xulq-atvor shakllariga thsqinlik qiladi",
+    "wrong": [
+      "salbiy xulq-atvor shaklini mustahkamlash",
+      "xulq-atvorni shakllantiradi",
+      "boshqa tashabbuskorlik harakat shakllarini keltirib chiqaradi"
+    ]
+  },
+  {
+    "q": "Quyidagi qaysi ikki jarayon pedagogik psixologiyaning predmeti hisoblanadi?",
+    "correct": "ta’lim va tarbiya",
+    "wrong": [
+      "ta’lim va taraqqiyot",
+      "pedagogik muomala va ta’lim olish",
+      "psixik hsish va rivojlanish"
+    ]
+  },
+  {
+    "q": "M.I.Lisina fikricha bolalarda muloqotning asosiy vositasi…?",
+    "correct": "ko‘rgazmali-harakat, tabiiy-hissiy",
+    "wrong": [
+      "ekspressiv-hissiy, predmetli-harakatli, nutqiy",
+      "o‘yin, ifodali va hissiy haraktlar",
+      "roli o‘yinlar, timsoliy tushunchalar"
+    ]
+  },
+  {
+    "q": "О‘qituvchining bir vaqtning о‘zida diqqatni bir nechta obyektga qarata olishi diqqatning qaysi xususiyatiga tegishli?",
+    "correct": "Taqsimlanishi",
+    "wrong": [
+      "Barqarorligi",
+      "Kо‘lami",
+      "Kо‘chishi"
+    ]
+  },
+  {
+    "q": "Maqsad va irodaviy zо‘r berish qaysi diqqat turida mavjud?",
+    "correct": "Ixtiyoriy yoki maqsadli",
+    "wrong": [
+      "Ixtiyorsiz",
+      "Ixtiyoriydan sо‘ngi",
+      "Maqsadsiz"
+    ]
+  },
+  {
+    "q": "Ixtiyorsiz diqqat qanday hosil bо‘ladi ?",
+    "correct": "Qat’iy maqsad asosida xosil bо‘ladi",
+    "wrong": [
+      "Tо‘satdan ta’sir etib, bizning xohishimiz-dan tashqarida xosil bо‘ladi",
+      "Diqqat-ning tо‘planishi asosida xosil bо‘ladi",
+      "Irodaviy zо‘riqish asosida xosil bо‘ladi"
+    ]
+  },
+  {
+    "q": "Har tomonlama rivojlangan, nihoyatda kuchli va takrorlan-mas qobiliyat nima deb ataladi?",
+    "correct": "Iste’dod",
+    "wrong": [
+      "Iqtidor",
+      "Layoqat",
+      "Diqqat"
+    ]
+  },
+  {
+    "q": "Qobiliyat turlarini kо‘rsating.",
+    "correct": "Umumiy, maxsus",
+    "wrong": [
+      "Shaxsiy, ma’naviy",
+      "Tabiiy, ijtimoiy",
+      "Pedagogik, didaktiv"
+    ]
+  },
+  {
+    "q": "Tug‘malik alomatlari bor individual sifatlar qanday ataladi?",
+    "correct": "Layoqat",
+    "wrong": [
+      "Qobiliyat",
+      "Daxolik",
+      "Intellekt,"
+    ]
+  },
+  {
+    "q": "Yaxshilik, mehribonlik, talabchanlik, takabburlik va boshqalar xarakterning qaysi xislatlariga taalluqli?",
+    "correct": "Jamoada va ba’zi insonlarga bо‘lgan munosabatni aks ettiruvchi munosabatlar",
+    "wrong": [
+      "Narsalarga bо‘lgan munosabatni aks ettiruvchi xususiyatlar",
+      "Mehnatga bо‘lgan munosabat-ni aks ettiruvchi munosabat-lar",
+      "Shaxsning о‘ziga bо‘lgan munosabatni aks ettiruvchi xususiyatlar"
+    ]
+  },
+  {
+    "q": "Layoqat turlari tо‘g‘ri berilgan qatorni kо‘rsating.",
+    "correct": "Tabiiy, ijtimoiy",
+    "wrong": [
+      "Ichki, tashqi",
+      "Tabiiy, tug‘ma",
+      "Keng, tor"
+    ]
+  },
+  {
+    "q": "Intellekt bu...",
+    "correct": "Aql idrokning о‘lchab, о‘zgartirib, rivojlantirib bо‘ladigan bо‘lagi",
+    "wrong": [
+      "Har tomonlama rivojlan-gan, nihoyatda kuchli qobiliyat",
+      "Tug‘malik alomatlari bor individual sifatlar",
+      "Shaxslararo munosabatlar yig‘indisi"
+    ]
+  },
+  {
+    "q": "Qobiliyatlar nimada namoyon bо‘ladi?",
+    "correct": "Faoliyat jarayonida",
+    "wrong": [
+      "Yashash jarayonida",
+      "Ta’lim jarayonida",
+      "О‘yinda"
+    ]
+  },
+  {
+    "q": "I.P.Pavlov ta’limotiga kо‘ra melanxolik tipni xarakterlang.",
+    "correct": "Kuchsiz",
+    "wrong": [
+      "Kuchli muvozanat-siz xarakatchan",
+      "Kuchli muvozanatli xarakatchan",
+      "Kuchli muvozanatli kam xarakat"
+    ]
+  },
+  {
+    "q": "Xarakter sо‘zi qaysi tildan olingan va ma’nosi nima ?",
+    "correct": "Lotincha: hulq-atvor xususiyat",
+    "wrong": [
+      "Yunoncha tug‘ma dog‘lar his qilish",
+      "Grekcha: hislat xususiyat ruxiy qо‘zg‘alish",
+      "Grekcha: zarb qilish belgi kuch"
+    ]
+  },
+  {
+    "q": "Temperament bu.....",
+    "correct": "His - tuyg‘ular-ning paydo bо‘lish tezligi va kuchida hamda kishining umumiy xarakatchanli-gida namoyon bо‘ladigan individual psixologik xususiyatlar yig‘indisi",
+    "wrong": [
+      "Ongning nazoratsiz yoki yetarli ishtirokisiz ma’lum maqsadni kо‘zlamay qilingan xarakatlar",
+      "Shaxsiy bilim, kо‘nikma-lar va malakalar-ni nisbatan osonlik bilan egallab olishdan iborat bо‘lgan psixik sifatlar",
+      "Kishining vokeqlikka bо‘lgan munosabatida vujudga keladigan va uning hulqi xarakatida ta’sir qildiradigan psixik xususiyatlar yig‘indisi"
+    ]
+  },
+  {
+    "q": "Iroda kuchi nimada namoyon bо‘ladi?",
+    "correct": "Qabul qilingan qarorni qat’iyatlilik bilan amalga oshirishda",
+    "wrong": [
+      "Maqsadni belgilashda",
+      "Ikkinchi signallar sistemasi faoliyati-da",
+      "Motivlar kurashida"
+    ]
+  },
+  {
+    "q": "Irodaviy xarakatlarni kо‘rsating.",
+    "correct": "Ixtiyoriy, ixtiyorsiz",
+    "wrong": [
+      "Ijtimoiy, shaxsiy",
+      "Amaliy, nazariy",
+      "Ixtiyoriy"
+    ]
+  },
+  {
+    "q": "Ongning nazoratsiz yoki yetarli ishtirokisiz ma’lum maqsadni kо‘zlamay qilingan xarakatlar bu...",
+    "correct": "Ixtiyorsiz xarakatlar",
+    "wrong": [
+      "Irodaviy xarakatlar",
+      "Ixtiyoriy xarakatlar",
+      "Maqsadli xarakatlar"
+    ]
+  },
+  {
+    "q": "Arzimas qiyinchiliklarni bartaraf etish, maqsadga erishish, qabul qilingan qarorni bajarish, tо‘siqlarni yengish kabilar.....",
+    "correct": "Irodani mustaqil tarbiyalash usullari hisoblanadi",
+    "wrong": [
+      "Ijobiy fazilatlar yig‘indisi hisoblanadi",
+      "Qat’iyat-lilik hisoblana-di",
+      "О‘qitish usullari hisoblanadi"
+    ]
+  },
+  {
+    "q": "Nisbatan zaif lekin, ancha uzoq davom etadigan kishining xolatiga ta’sir etadigan hissiy xolat qanday ataladi?",
+    "correct": "Kayfiyat",
+    "wrong": [
+      "Qobiliyat",
+      "Iroda",
+      "Qiziqish"
+    ]
+  },
+  {
+    "q": "Stress sо‘zining ma’nosi nima?",
+    "correct": "Inglizcha – zо‘riqish, jiddiylik, keskinlik",
+    "wrong": [
+      "Yunoncha –zaiflik",
+      "Lotincha – ichki xayajonlanish",
+      "Yunoncha -kuch"
+    ]
+  },
+  {
+    "q": "Yuksak xislar tо‘g‘ri berilgan qatorni kо‘rsating.",
+    "correct": "Ma’naviy, intellektual, nafosat",
+    "wrong": [
+      "Burch, vijdon",
+      "Muxabbat, dо‘stlik",
+      "Ahloqiy, ma’naviy"
+    ]
+  },
+  {
+    "q": "M.I.Lisina fikricha bolalarda muloqotning asosiy vositasi…?",
+    "correct": "ko‘rgazmali-harakat, tabiiy-hissiy",
+    "wrong": [
+      "ekspressiv-hissiy, predmetli-harakatli, nutqiy",
+      "roli o‘yinlar, timsoliy tushunchalar",
+      "o‘yin, ifodali va hissiy haraktlar"
+    ]
+  },
+  {
+    "q": "Biogenetik va sotsiogenetik nazariyalar bir-biridan quyidagi mezonlar bilan farqlanadi.",
+    "correct": "inson taraqqiyotida taribiyaning roli",
+    "wrong": [
+      "kishining shaxs sifatida shakllanishini aniqlovchi manbalariga khra",
+      "ta’lim va taraqqiyotlarning munosabatiga kra",
+      "inson taraqqiyotida biologik omillarning roli"
+    ]
+  },
+  {
+    "q": "Tarbiya jarayoni …ga yhnaltirilgan.",
+    "correct": "insonni shaxs sifatida, uning atrof-muhitga, jamiyatga va kishilarga munosabatini shakllantirish",
+    "wrong": [
+      "bilim va tarbiya berishga",
+      "bilish jarayonlarni shakllantirish",
+      "kishi tomonidan bilim, kunikma va malakalarning orttirilishi"
+    ]
+  },
+  {
+    "q": "Pedagogik psixologiyaning vazifalari?",
+    "correct": "ta’lim va tarbiya jarayonining psixologik qonuniyatlarini o‘rganish",
+    "wrong": [
+      "shaxsni shakllantirish",
+      "ta’lim va tarbiya jarayonini ilmiy-psixologik asosda tashkil qilish",
+      "ta’lim va tarbiya jarayonini takomillashtirish"
+    ]
+  },
+  {
+    "q": "Pedagogik psixologiyaning predmeti?",
+    "correct": "ta’lim va tarbiya jarayonining psixologik asoslari",
+    "wrong": [
+      "o‘qituvchining psixologiyasi",
+      "Ta’lim metodlarining psixologiya asoslari.",
+      "o‘qish, o‘qitish, tarbiya va kasb tanlash"
+    ]
+  },
+  {
+    "q": "O‘qituvchining o‘quvchini, tarbiyalanuvchini ichki dunyosiga kira bilish, psixologik kuzatuvchanlik qobiliyati qanday turdagi pedagogik qobiliyat hisoblanadi?",
+    "correct": "Perseptiv qobiliyat.",
+    "wrong": [
+      "Akademik qobiliyat",
+      "SHaxs bilan bog‘liq qobiliyat",
+      "Didaktik qobiliyat"
+    ]
+  },
+  {
+    "q": "Pedagogik qobiliyatlarga nimalar kiradi?",
+    "correct": "Didaktik qobiliyatlar, akademik qobiliyatlar, perseptiv qobiliyatlar, nutk qobiliyati, tashkilotchilik qobiliyati, avtoritar qobiliyati, kommunikativ qobiliyati, pedagogik hayol, diqqatni taqsimlay olish qobiliyati",
+    "wrong": [
+      "Bolalarning asab psixik taraqqiyoti darajasini aniqlay bilishi; o‘quvchilarni to‘g‘ri tushunib, ularninig xulq-atvori sabablarini tushuntirishni bilishi.",
+      "Bolalarni yaxshi ko‘rishi, mehnatsevarlik, mehribonlik, kamtarlik, odamiylik, uddaburonlik, jamoat ishlarida faollik",
+      "O‘qituvchining kuzatuvchanligi, o‘z diqqat e’tiborini taqsimlay olishi, o‘ziga tanqidiy munosabatda bo‘lishi, pedagogik takt, nutqning emotsional ifodalanishi, kuzatuvchanligi, diqqat e’tiborini taqsimlay olish qobiliyati"
+    ]
+  },
+  {
+    "q": "O’qituvchining shaxsiy xislatlariga nimalar kiradi?",
+    "correct": "Bolalarni yaxshi ko‘rishi, mehnatsevar-lik, mehribonlik, kamtarlik, odamiylik, uddaburonlik, jamoat ishlarida faollik.",
+    "wrong": [
+      "Bolalar jamoasini uyushtira bilishi, turli sharoitlarda bolalar jamoasini boshqara olish.",
+      "Kuzatuvchanligi, diqqat e’tiborini taqsimlay olishi.",
+      "O‘ziga tanqidiy munosabatda bo‘lishi, pedagogik takt, nutqning emotsional ifodalanishi, o‘zini yuqori baholash, empatiya."
+    ]
+  },
+  {
+    "q": "Tarbiyaga berilgan quyidagi ta’riflarning qaysi biri uning mohiyatini aniq aks ettiradi",
+    "correct": "Tarbiya – shaxsda ijtimoiy ahamiyatli ehtiyojlarni shakllantirish jarayoni",
+    "wrong": [
+      "Tarbiya – shaxsni jamiyat hayotining turli sohalariga oid ilmiy ma’lumotlar bilan qurollantirish jarayoni",
+      "Tarbiya – shaxsning ilmiy dunyoqara-shini shakllash-tirish uchun tashkil etiladigan tizimli jarayon.",
+      "Tarbiya – atrof olamdagi voqea hodisalarni ratsional tushuntirish qobiliyatini shakllantirish jarayoni"
+    ]
+  },
+  {
+    "q": "Ta’lim jarayonida o’qituvchi o’quvchining avvalo o’qituvchining qanday faolligini boshqarishi ko’zda tutiladi",
+    "correct": "Bilish sohasidagi faollik",
+    "wrong": [
+      "Ijtimoiy foydali faoliyatdagi faollik",
+      "SHaxslararo munosabatlardagi faollik",
+      "Jismoniy faollik."
+    ]
+  },
+  {
+    "q": "Tarbiyaga berilgan quyidagi ta’riflarning qaysi biri uning mohiyatini aniq aks ettiradi",
+    "correct": "Tarbiya – shaxsda ijtimoiy ahamiyatli ehtiyojlarni shakllantirish jarayoni",
+    "wrong": [
+      "Tarbiya – atrof olamdagi voqea hodisalarni ratsional tushuntirish qobiliyatini shakllantirish jarayoni",
+      "Tarbiya – shaxsni jamiyat hayotining turli sohalariga oid ilmiy ma’lumotlar bilan qurollan-tirish jarayoni",
+      "Tarbiya – shaxsning ilmiy dunyoqarashini shakllash-tirish uchun tashkil etiladigan tizimli jarayon"
+    ]
+  },
+  {
+    "q": "Inson ruhiyatining rivojlanish davrlarini aniqlash shu sohadagi ma’lumotlarni to’plash va ilmiy tadqiq etishni psixologiyaning qaysi sohasi o’rganadi",
+    "correct": "YOsh psixologiyasi",
+    "wrong": [
+      "Tibbiyot psixologi-yasi",
+      "Ijtimoiy psixologiya",
+      "Umumiy psixologiya"
+    ]
+  },
+  {
+    "q": "Pubertat davri qaysi yosh davriga thg‘ri keladi va bu davr qanday hodisa bilan tavsiflanadi",
+    "correct": "O‘smirlik davri, jinsiy etilishning ro‘y berishi",
+    "wrong": [
+      "O‘smirlik davri, mustaqillikka intilishning kuchayishi",
+      "Kichik maktab yoshi, o‘quv faoliyatida baho olish motivining ustunligi",
+      "Ilk o‘spirinlik, kasb tanlash muammosining hal qiluvchi bosqichga etishi."
+    ]
+  },
+  {
+    "q": "O‘smirlik davrida etakchi faoliyat sifatida gavdalanadigan faoliyat turi qaysi",
+    "correct": "Intim-shaxsiy muloqot.",
+    "wrong": [
+      "O‘quv faoliyati",
+      "Bevosita emotsional muloqot",
+      "Predmetli-manipulyativ faoliyat"
+    ]
+  },
+  {
+    "q": "Predmetli-manipulyativ faoliyat qaysi yosh davrida etakchi faoliyat bo‘lib hisoblanadi",
+    "correct": "Ilk bolalik davri",
+    "wrong": [
+      "Kichik maktab yoshi.",
+      "Go‘daklik davri",
+      "Maktabgacha yosh davri"
+    ]
+  },
+  {
+    "q": "Qaysi davrdan boshlab odatda bolalar narsa buyumlarni o‘z vazifasiga muvofiq qo‘llay boshlaydi",
+    "correct": "Ilk bolalik davri",
+    "wrong": [
+      "Go‘daklik davri",
+      "CHaqaloqlik davri",
+      "maktab"
+    ]
+  },
+  {
+    "q": "Ikki yoshga etgan bolaning faol so‘zlardan iborat lug‘at boyligi nechta so‘zni o‘z ichiga oladi",
+    "correct": "200-300 ta",
+    "wrong": [
+      "50-100 ta",
+      "10-20 ta",
+      "500-1000 ta."
+    ]
+  },
+  {
+    "q": "Quyidagi xususiyatlaridan qaysi biri kichik maktab yoshiga xos",
+    "correct": "Taqlidchanlik",
+    "wrong": [
+      "Ishonuvchanlik",
+      "Tanglik",
+      "Bilimga qiziquvchan-lik"
+    ]
+  },
+  {
+    "q": "Yosh psixologiyasi va pedagogik psixologiya sohalaridagi tadqiqotlarda o‘quvchining guruhdagi ijtimoiy mavqeini o‘rganishda ko‘pincha qaysi metod qo‘llanadi.",
+    "correct": "Sotsiometriya",
+    "wrong": [
+      "Test",
+      "Faoliyat mahsulini o‘rganish",
+      "So‘rov"
+    ]
+  },
+  {
+    "q": "O‘spirinlk davridagi asosiy faoliyat bu….",
+    "correct": "Mehnat va ta’lim.",
+    "wrong": [
+      "Mehnat",
+      "Mehnat va muloqot",
+      "Ta’lim"
+    ]
+  },
+  {
+    "q": "Etuklik davrining muhim psixologik xususiyatlaridan biri qaysi qatorda ko‘rsatilgan",
+    "correct": "O‘z o‘ziga hisob berish",
+    "wrong": [
+      "Umrning o‘tishi",
+      "Ijtimoiy faoliyatda ishtirok etish",
+      "Organizmdagi o‘zgarishlar"
+    ]
+  },
+  {
+    "q": "YOshlik davrida uchraydigan qiyinchiliklarni toping",
+    "correct": "Ijtimoiy, bilim va bilishga oid, mutaxassislik bilan bog‘liq.",
+    "wrong": [
+      "Ijtimoiy-iqtisodiy, mutaxassislik, bilimga oid.",
+      "Ijtimoiy-iqtisodiy, kasbiy, mutaxassis-lik bilan bog‘liq.",
+      "Mehnat jamoalari, shaxslararo munosabat-lari to‘siqlar."
+    ]
+  },
+  {
+    "q": "“Mazkur yosh davrida o‘zini boshqarishning tarkibiy qismlari ijodiy tafakkur, muayyan hayotiy tajriba, o‘zlashtirilgan bilimlarni tartibga solish asosida his-tuyg‘ular qarashlar, ahloqiy qadriyatlar, o‘zligini anglash va barqaror e’tiqod shakllanadi.” Ushbu fikrlar qaysi yosh davri uchun xos",
+    "correct": "Ilk o‘spirinlik davri.",
+    "wrong": [
+      "O‘smirlik davri.",
+      "Etuklik davri.",
+      "Ilk o‘spirinlik davri."
+    ]
+  },
+  {
+    "q": "............ yoshdagi bola idrokning o‘tkirligi, ishonuvchanligi, xotiraning kuchliligi, tafakkurning yaqqolligi bilan boshqa yoshdagi bolalardan ajralib turadi",
+    "correct": "Kichik maktab yoshi.",
+    "wrong": [
+      "O‘smirlik.",
+      "O‘spirinlik.",
+      "CHaqaloqlik."
+    ]
+  },
+  {
+    "q": "Ta’lim psixik rivojlanishning orqasidan boradi va unga moslashadi degan fikrni ilgari surgan olimni toping.",
+    "correct": "L.S.Vigotskiy",
+    "wrong": [
+      "V.SHtern",
+      "J.Piaje",
+      "D.Bruner"
+    ]
+  },
+  {
+    "q": "An’anaviy jihatdan olganda bolaning maktabga tayyorgarligi qaysi aspektlarda ko‘riladi",
+    "correct": "Intellektual, emotsional, ijtimoiy",
+    "wrong": [
+      "Emotsional etuklik, ijtimoiy etuklik.",
+      "Intellektual etuklik, biologik etuklik.",
+      "Intellek-tual, biologik, ijtimoiy."
+    ]
+  },
+  {
+    "q": "Ilk o‘spirinning psixologik rivojlanishini harakatga keltiruvchi kuchlar qaysi qatorda to‘g‘ri berilgan.",
+    "correct": "Jamoat tashkilotlari, maktab jamoasi ta’lim jarayoni qo‘yadigan talablar darajasining oshishi bilan u erishgan psixik kamolot o‘rtasidagi ziddiyatdan iborat.",
+    "wrong": [
+      "Hayotda o‘z hrnini topishga intilish, kasb-hunar egallash ixtisoslikni tanlash, istiqbol rejasini tuzish",
+      "Turli qarama-qarshiliklar ziddiyatlar, shuningdek ahloqiy, aqliy, nafosat jihatdan tez o‘sishi.",
+      "Ijtimoiy hayotda maktab jamoasida tengqurlari bilan munosabat-larda egallagan mutlaqo yangicha mavqei ta’sirida."
+    ]
+  },
+  {
+    "q": "Yоshlik davrida uchraydigan qiyinchiliklarni toping.",
+    "correct": "Ijtimoiy, bilim va bilishga oid, mutaxassislik bilan bog‘liq.",
+    "wrong": [
+      "Ijtimoiy-iqtisodiy, mutaxassislik, bilimga oid.",
+      "Mehnat jamoalari, shaxslararo munosabat-lari to‘siqlar.",
+      "Ijtimoiy-iqtisodiy, kasbiy, mutaxassis-lik bilan bog‘liq."
+    ]
+  },
+  {
+    "q": "Maktabgacha tarbiya yoshida yuzaga keladigan inqirozning xarakterli belgilari nimalardan iborat.",
+    "correct": "Bolada “Men” tushunchasining shakillanishida yuzaga keluvchi inqiroz.",
+    "wrong": [
+      "Kattalar ta’siridan qutilish.",
+      "Bir yosh davridan boshqa davrga o‘tishdagi qiyinchilik-dan.",
+      "Bolaning hoxish-istaklarining qondirilmasligi."
+    ]
+  },
+  {
+    "q": "Bola shaxsini ta’limga psixologik tayyorgarligi deganda nimalar nazarda tutiladi.",
+    "correct": "Bolaning ob’ektiv va sub’ektiv jihatdan maktab talabiga tayyorligi.",
+    "wrong": [
+      "Muayyan reja asosida tartibli ko‘p qirrali maqsadga yo‘naltirilgan o‘zaro mantiqiy bog‘liqlik.",
+      "Bolaning idrokining o‘tkirligi, ravshanligi diqqat xususiyat-larini rivojlanishi.",
+      "Muayyan reja asosida tartibli ko‘p qirrali maqsadga yo‘naltirilgan o‘zaro mantiqiy bog‘liqlik."
+    ]
+  },
+  {
+    "q": "Yoshlik davrida yigit-qizlar kamolotida qanday psixologik mexanizmlar ta’sir khrsatadi.",
+    "correct": "Mehnat jamoasi, oila mikro muhit va norasmiy ulfatlar.",
+    "wrong": [
+      "Tashqi muhit, shaxslararo munosabatlar.",
+      "Mehnat jamoasidagi iqlim, oila.",
+      "Mexnat jamoasi va norasmiy ulfatlar"
+    ]
+  },
+  {
+    "q": "Orzu kanday hayol ekanini kо‘rsating.",
+    "correct": "Ixtiyoriy, shirin xayol",
+    "wrong": [
+      "Faol, ijodiy xayol",
+      "Faol, qayta tiklovchi xayol",
+      "Passiv, ixtiyorsiz xayol"
+    ]
+  },
+  {
+    "q": "Yоsh davrlar psixologiyasi nimani o‘rganadi",
+    "correct": "Inson psixikasining rivojlanish qonuniyatlari va xususiyatlari hamda shu rivojlanishning bosqichlarini.",
+    "wrong": [
+      "Insonda turli psixik jarayonlar rivojlanishining hziga xos ususiyatlarini uning turli xil faoliyatlarini va shaxsni tarkib topishini.",
+      "Insonda turli psixik jarayonlar rivojlanishining hziga xos ususiyatlarini uning turli xil faoliyatlarini va shaxsni tarkib topishini.",
+      "Turli yoshdagi odamlarning psixik rivojlanish jarayonini shaxsning shakllanishi hamda o‘zaro munosabati qonuniyatlarini o‘rganishdir."
+    ]
+  },
+  {
+    "q": "Xayolning muxim xususiyatlarini aniqlang.",
+    "correct": "Umumlashtirish, tipiklashtirish",
+    "wrong": [
+      "Esda saqlash, ega tushirish, eslash",
+      "Xotira tasavvurlarini analiz va sintez qilish",
+      "Tormozlanish va qо‘zg‘alish"
+    ]
+  },
+  {
+    "q": "Tush kо‘rish kaysi psixik jarayon?",
+    "correct": "Xayol, diqqat,",
+    "wrong": [
+      "Tafakkur, nutq",
+      "Xotira, tasavvur",
+      "Sezgi, idrok"
+    ]
+  },
+  {
+    "q": "Xayolnnng nerv-fiziologik mexanizmlarinn kо‘rsating.",
+    "correct": "Yarim sharlar pо‘stida muvaqqat bog‘lanishlar-ning tiklanishi va qо‘shilishi",
+    "wrong": [
+      "Kuchli qо‘zg‘alish о‘chog‘ining vujudga kelishi",
+      "Dinamik streotip",
+      "Muvaqqat bog‘lanish-larning hosil bо‘lishi"
+    ]
+  },
+  {
+    "q": "Ijodiy xayol usullari nimalardan iborat?",
+    "correct": "Oldindan muayyan maqsadga qaratilgan va yangilik yaratadigan xayol",
+    "wrong": [
+      "Orzu-fantaziya, ideal",
+      "Turkumlashtirish",
+      "Agglyutinatsiya, ta’kidlash, kattalash tirish, kichiklash- tirish"
+    ]
+  },
+  {
+    "q": "Xayol-bu...",
+    "correct": "Tajribamizda uchramagan narsa va hodisalar obrazini mavjud tasavvurlarimiz asosida miyamizda yaratish jarayonn",
+    "wrong": [
+      "Sezgan, idrok qilgan obrazlar xususiyatini aks ettirish",
+      "Obyektiv dunyodagi voqelikning ongimizda umumlashgan holda aks etishi",
+      "Inson ijodiy faoliyatining zaruriy sharti, borliqni aks ettirish jarayoni"
+    ]
+  },
+  {
+    "q": "Xotiraning individual farqlarini ifodalab bering.",
+    "correct": "Esda qoldirish va esdan chiqarish tezligi darajasi",
+    "wrong": [
+      "Ixtiyoriy esda olib qolish darajasi",
+      "Esda uzoq vaqt saqlash darajasi",
+      "Esda qoldirish, esda saqlash"
+    ]
+  },
+  {
+    "q": "Eslash deb nimaga aytiladi?",
+    "correct": "Bir marta idrok qilgan materialni esga tushirish",
+    "wrong": [
+      "Tasavvurlarimizdagi materialni esga tushirish",
+      "Ikki yoki bir necha marta idrok qilgan materialni esga tushirish",
+      "Kо‘rgan materialni esga tushirish"
+    ]
+  },
+  {
+    "q": "Tasavvurlar, tabiat va hayot manzaralari, tovush, hid, ta’m bilan bog‘liq bо‘lgan xotira turini aniqlang.",
+    "correct": "Emotsional xotira",
+    "wrong": [
+      "Harakat xotirasi",
+      "Obrazli (eydetik) xotira",
+      "Sо‘z-mantiq xotirasi"
+    ]
+  },
+  {
+    "q": "Esga tushirish jarayonlarini belgilang.",
+    "correct": "Eslash, tanish va xotirlash",
+    "wrong": [
+      "Bevosita idrok qilgan va esda saqlagan materi-allarni esga tushirish",
+      "Ixtiyoriy esga tushirish",
+      "Ma’nosiga tushunib esda olib qolish"
+    ]
+  },
+  {
+    "q": "Faoliyat maqsadi tarziga kо‘ra xotira turini aniqlang.",
+    "correct": "Ixtiyoriy, ixtiyorsiz",
+    "wrong": [
+      "Qisqa va uzoq muddatli",
+      "Harakat, emotsional, obrazli",
+      "Operativ, sо‘z-mantiq"
+    ]
+  },
+  {
+    "q": "Psixik faolligiga kо‘ra xotira turini aniqlang.",
+    "correct": "Harakat, emotsional, obrazli, sо‘z-mantiq",
+    "wrong": [
+      "Sezilgan, idrok qilingan buyumlarni xotirlash",
+      "Qisqa muddatli, uzoq muddatli, operativ",
+      "Ixtiyorsiz, ixtiyoriy"
+    ]
+  },
+  {
+    "q": "Illyuziya bu...",
+    "correct": "О‘ziga ta’sir etib turgan olamni notо‘g‘ri idrok qilish",
+    "wrong": [
+      "Qо‘zg‘ovchilar ta’siriga moslashish",
+      "Narsalar obrazining nisbatan turg‘unligi",
+      "Predmetli yaqqol obrazlarni yaratish"
+    ]
+  },
+  {
+    "q": "Quyidagi qoidalarning qaysi biri xotiraga berilgan?",
+    "correct": "Insonning bilim va tajribalarini egallash, esda saqlash, esga tushirishdan iborat bilish jarayoni",
+    "wrong": [
+      "Oldin qabul qilingan tasavvurlarni esda saqlash",
+      "Dunyoni umumlashtirib miyada aks ettirish jarayoni",
+      "О‘tmishdagi voqealarni amaliy faoliyatda qо‘llash jarayoni"
+    ]
+  },
+  {
+    "q": "Idrokning murakkab turlariga nimalar kiradi?",
+    "correct": "Vaqt, fazo va xarakatni idrok qilish",
+    "wrong": [
+      "Kо‘rish, eshitish, hid bilish idroki",
+      "Teri-harakatni idrok qilish",
+      "Og‘riqni, muvozanat о‘zgarishini sezish"
+    ]
+  },
+  {
+    "q": "Adaptatsiya – bu...",
+    "correct": "Sezgi a’zolarining qо‘zg‘ovchilar ta’siriga moslashishi",
+    "wrong": [
+      "A’zolarning muhitga moslanishi",
+      "Kuchli qо‘zg‘ovchilar ta’siri ostida sezgilarning zaiflashishi",
+      "Qо‘zg‘ovchi ta’siri ostida sezgilarning о‘zgarishi"
+    ]
+  },
+  {
+    "q": "Sezgi qanday jarayon?",
+    "correct": "Sodda",
+    "wrong": [
+      "Konkret (yaqqol)",
+      "Abstrakt",
+      "Murakkab"
+    ]
+  },
+  {
+    "q": "Sezgilarning asosiy xususiyatlari – bu...",
+    "correct": "Sifati, tezligi, davomiyligi, joylashgan о‘rni",
+    "wrong": [
+      "Fazo, vaqt va harakat",
+      "Sezgirlik, adaptatsiya, sensibilizatsiya",
+      "Obyektiv olamdagi narsa va hodisalarning bosh miya pо‘stida aks etishi"
+    ]
+  },
+  {
+    "q": "Ichki diqqat nima?",
+    "correct": "Manbai bizning tasavvurlarimiz, fikrlarimizda bо‘lgan diqqat",
+    "wrong": [
+      "Fikrlarning tashqi obyektlarga bо‘linishidagi diqqat",
+      "Manbai bizning ongimizdan tashqarida bо‘lgan diqqat",
+      "Ongimizning bir obyekt ustiga yо‘nalishi"
+    ]
+  },
+  {
+    "q": "Diqqatning nerv-fiziologik asosini tahlil qiling.",
+    "correct": "Optimal qо‘zg‘alish о‘chog‘i",
+    "wrong": [
+      "Muvaqqat bog‘lanishlar tizimi",
+      "Analizatorlar kompleksi",
+      "Shartli reflekslar"
+    ]
+  },
+  {
+    "q": "Barqaror diqqatni aniqlang.",
+    "correct": "Uzoq muddatgacha diqqatni muayyan obyektga qaratib tura olishi",
+    "wrong": [
+      "Diqqatning bir narsadan ikkinchisiga о‘tishi",
+      "Diqqat obyektiga kо‘p narsalarni kirita olishi",
+      "Bir vaqtda diqqatning bir necha obyektlarga bо‘linishi"
+    ]
+  },
+  {
+    "q": "Irodaviy jarayonning eng muhim xususiyatini aniqlang.",
+    "correct": "Belgilangan qarorni ijro etish",
+    "wrong": [
+      "О‘z-о‘zini tuta bilish va mustaqillik",
+      "Tashabbuskor bо‘lish",
+      "Kuchli irodaga ega bо‘lish"
+    ]
+  },
+  {
+    "q": "Axloqiy hislarga nimalar kiradi?",
+    "correct": "Burch, vijdon, vijdoniy burch, mas’uliyatni his qilish",
+    "wrong": [
+      "Taajjublanish, ikkilanish, ruhlanish",
+      "Xayron qolish, ishonch, ikkilanish",
+      "Ehtiros, affekt, kayfiyat, emotsiya"
+    ]
+  },
+  {
+    "q": "Bilim, malaka va aqliy harakatlarni rejali (bosqichma-bosqich) shakllantirish nazariyasi muallifi?",
+    "correct": "Galperin P.YA.",
+    "wrong": [
+      "Vigotskiy L.S.",
+      "Leonteev A.N.",
+      "Talizina"
+    ]
+  },
+  {
+    "q": "P.YA.Galperin nazariyasiga khra bilim, malaka va aqliy harakatlarni rejali (bosqichma-bosqich) shakllantirish nechta bosqichda amalga oshiriladi?",
+    "correct": "4",
+    "wrong": [
+      "8",
+      "2",
+      "6"
+    ]
+  },
+  {
+    "q": "Oliy hislarni aniqlang.",
+    "correct": "Axloqiy, aqliy, estetik, praksik",
+    "wrong": [
+      "Extiros, e’tiqod, dunyoqarash",
+      "Kayfiyat, hayron qolish, ruhlanish",
+      "Xissiy ton, affekt, emotsiya"
+    ]
+  },
+  {
+    "q": "Hissiyot bu -...",
+    "correct": "Narsa va xodisalarga bо‘lgan munosabatimiz va ulardan hosil bо‘ladigan kechinmalarning ongda aks etishi",
+    "wrong": [
+      "Kishining yashash sharoiti, ta’lim-tarbiyasi va atrofidagilarga bо‘lgan munosabatida namoyon bо‘ladigan individual xususiyati",
+      "Narsa va xodisalarni, kechirilgan tuyg‘u va hislarni esda qoldirish, esga tushirishdan iborat psixik jarayon",
+      "Inson psixikasining о‘ziga xosligi"
+    ]
+  },
+  {
+    "q": "Faoliyatni о‘zlashtirish manbai nimadan iborat?",
+    "correct": "Mehnat va о‘yin jarayoni",
+    "wrong": [
+      "Ijodiy ish jarayoni",
+      "Qiziqish, intilish, faollik kо‘rsatish jarayoni",
+      "Ta’lim-tarbiya jarayoni"
+    ]
+  },
+  {
+    "q": "Faoliyat nimalardan tuzilgan?",
+    "correct": "Faoliyatni vujudga keltiradigan ehtiyojlardan",
+    "wrong": [
+      "Harakatlarni bajarishdan",
+      "Amallar va ish-harakatlardan",
+      "Faollik kо‘rsatish uchun maqsadni aniqlashdan"
+    ]
+  },
+  {
+    "q": "Konformlilik bu...",
+    "correct": "Individning gurux fikrlariga tashqi tomondan qо‘shilib,ichki tomondan esa о‘z fikrida qolishi",
+    "wrong": [
+      "Shaxsning о‘z fikrlarini tasdiqlashga harakat qilishi",
+      "Guruxlarga qо‘shilishni xohlashi va undan ajralmasligi",
+      "Insonning haqiqat shartlariga moslashuvi"
+    ]
+  },
+  {
+    "q": "Xotira jarayonini aniklang.",
+    "correct": "Esda olib qolish, esda saqlash, esga tushirish",
+    "wrong": [
+      "Ma’nosiga tushunib, tushunmay eslash",
+      "Voqelikning bо‘lib о‘tgan joyi, vaqtini xotirlash",
+      "О‘tmish merosini о‘rganish va tajriba orttirish"
+    ]
+  },
+  {
+    "q": "Idrokning mazmuniga kо‘ra turlarini aniqlang.",
+    "correct": "Vaqt, harakat va fazoni idrok qilish",
+    "wrong": [
+      "Appersepsiya, illyuziya, gallyusinatsiya",
+      "Ixtiyoriy va ixtiyorsiz idrok",
+      "Kо‘rish, eshitish, hid bilish"
+    ]
+  },
+  {
+    "q": "Idrok ta’rifini aniqlang.",
+    "correct": "Analizatorlarga ta’sir etgan narsa va xodisalarni, ularning belgi va xususiyatlarini miyada yaxlit bir butunligicha aks ettirish",
+    "wrong": [
+      "Narsa va hodisalarning muhim belgi va xususiyatlarini yaxlit aks ettirish",
+      "Voqelikni ilgari egallagan tajriba va malakalar asosida aks ettirish",
+      "Butun organizmdagi sezgilar yig‘indisi"
+    ]
+  },
+  {
+    "q": "Analizator – bu...",
+    "correct": "Sezgi hosil bо‘lishda zarur bо‘lgan anatom-fiziologik apparat",
+    "wrong": [
+      "Sezgi a’zolarining bir turi",
+      "Bosh miya pо‘stidagi maxsus markaz",
+      "Afferent nerv, retseptor"
+    ]
+  },
+  {
+    "q": "Sezgilar tasnifini aniqlang.",
+    "correct": "Kо‘rish, eshitish, hid va maza bilish muskul harakat, kenestik sezgilar",
+    "wrong": [
+      "Fazo, xarakat va vaqt",
+      "Sezgirlik adaptatsiya",
+      "Eksterioretseptor, proprioretseptor, interioretseptor"
+    ]
+  },
+  {
+    "q": "Sezgi – bu...",
+    "correct": "Narsa va xodisalarning ayrim belgi va xususiyatlarini, ichki a’zolarda rо‘y beradigan ayrim о‘zgarishlarini aks ettirish",
+    "wrong": [
+      "Dunyoni umumlashtirib aks ettirish",
+      "Sezish jarayonida tug‘iladigan xush va noxush tuyg‘ularni aks etgirish",
+      "Narsalarning muhim belgi va xususiyatlarini yaxlit aks ettirish"
+    ]
+  },
+  {
+    "q": "Diqqat xususiyatlari – bu...",
+    "correct": "Kо‘chib turishi, bо‘linishi, kо‘lami, kuchi, barqarorligi",
+    "wrong": [
+      "Tashqi va ichki",
+      "Sezgirlik, sensibilizatsiya, sinesteziya",
+      "Ixtiyoriy, ixtiyorsiz"
+    ]
+  },
+  {
+    "q": "Tashqi diqqat nima?",
+    "correct": "Fikrlarning tashqi obyektlarga yо‘nalishi",
+    "wrong": [
+      "Ongimizning bir obyekt ustiga yо‘nalishi",
+      "Manbai bizning tasavvurlarimiz, fikrlarimizda bо‘lgan diqqat",
+      "Manbai bizning ongimizdan tashqarida bо‘lgan diqqat"
+    ]
+  },
+  {
+    "q": "Diqqat turlari – bu...",
+    "correct": "Ixtiyoriy, ixtiyorsiz va ixtiyoriydan keyingi",
+    "wrong": [
+      "Diqqatning kо‘chib turishi",
+      "Tilak, istak, orzu, ideal",
+      "Barqaror, beqaror, kuchli va kuchsiz"
+    ]
+  },
+  {
+    "q": "Diqqatning ta’rifi qaysi javobda tо‘g‘ri berilgan?",
+    "correct": "Psixik faaliyatning muayyan obyekt ustiga yо‘nalishi va tо‘planishi",
+    "wrong": [
+      "Narsa va hodisalarni umumlashtirib aks etgirish",
+      "Har qanday faoliyatning zaruriy sharti",
+      "Narsa va xodisalarni yaxlit aks ettirish"
+    ]
+  },
+  {
+    "q": "Individuallik bu...",
+    "correct": "Ayrim psixologik jarayonlarning har bir shaxsning о‘zigagina xos bо‘lgan xususiyatlari",
+    "wrong": [
+      "Shaxsning hayot davomida orttirgan tajribasi",
+      "Chaqaloq, tilni va oddiy malakalarni о‘zlashtira olmaydigan odam",
+      "Shaxs psixologik xususiyatlarining qaytarilmaydigan birikmasi"
+    ]
+  },
+  {
+    "q": "Iroda sifatlarini aniqlang.",
+    "correct": "О‘z-о‘zini tuta bilish, mustaqillik, matonatlilik",
+    "wrong": [
+      "Dо‘stlik, о‘rtoqlik, muhabbat va sevgi",
+      "Insonparvarlik, gumanizm.",
+      "Qat’iyatlilik, hamkorlik, samimiylik, odillik"
+    ]
+  },
+  {
+    "q": "Shaxs ta’rifini aniqlang.",
+    "correct": "Jamiyat a’zosi sifatida odamlar bilan munosabatda bо‘ladigan konkret bir inson",
+    "wrong": [
+      "Ijtimoiy tajribani о‘zlashtirgan odam",
+      "Odamning insonlik jinsiga mansubligi",
+      "Inson shaxsining xarakterli tomoni, о‘z-о‘zini anglash"
+    ]
+  },
+  {
+    "q": "Emotsional holatlarga nimalar kiradi?",
+    "correct": "Hissiy ton, kayfiyat, ehtiros, ruxlanish, affekt, jiddiylik",
+    "wrong": [
+      "Xayron qolish, shubhalanish, ishonch, taajjublanish",
+      "Xamkorlik, dо‘stlik, о‘rtoklik, sevgi",
+      "Gumanizm, qiziquvchanlik, ranjish, uyalish"
+    ]
+  },
+  {
+    "q": "Iroda ta’rifini aniklang.",
+    "correct": "Maqsadga erishishda qiyinchiliklarni, tо‘siqlarni yengish bilan bog‘liq bо‘lgan ixtiyoriy, ongli harakat",
+    "wrong": [
+      "Kishining ma’lum bir faoliyatni bajara olishga bо‘lgan layoqati",
+      "Narsa va xodisalarning ayrim xususiyatlarini ongda aks ettirish",
+      "Narsa va hodisalar о‘rtasidagi munosabatlarning umumlashgan holda aks etishi"
+    ]
+  },
+  {
+    "q": "Emotsiya bu -…",
+    "correct": "Ehtiyoj va qiziqishlar bilan bog‘liq bо‘lgan yoqimli va yoqimsiz kechinmalari",
+    "wrong": [
+      "Shaxsning ijtimoiy aks ettiruvchi ichki va tashqi kechinmalari",
+      "Ongimizning ma’lum narsa va hodisalarga yо‘nalishi",
+      "Dо‘stlik, о‘rtoqlik, uyatchanlik, sevgi hissi"
+    ]
+  },
+  {
+    "q": "Motiv bu-…",
+    "correct": "Ehtiyojlarni qondirish bilan bog‘liq bо‘lgan faoliyatga moyillik",
+    "wrong": [
+      "Shaxs faoliyatining maxsus turi",
+      "Ehtiyojlarning hissiy namoyon bо‘lishi",
+      "Istaklar asosida ifodalangan ehtiyojlar tizimi"
+    ]
+  },
+  {
+    "q": "Kommunikativ munosabatlarda keng foydalaniladigan nutq bu ...",
+    "correct": "Og‘zaki nutq",
+    "wrong": [
+      "Afaziyalar",
+      "Yozma nutq",
+      "Ichki iutq"
+    ]
+  },
+  {
+    "q": "Motivatsiya nima?",
+    "correct": "Motivlarning qoida, dalil va qonuniyatlar bilan asoslanishi",
+    "wrong": [
+      "Shaxs faolligining manbai",
+      "Odamning xulq-atvoriga qarab xatti-harakatlarni taxlil qilish",
+      "Ehtiyojlarni qondirishga moyillik"
+    ]
+  },
+  {
+    "q": "Tarixiy shakllangan muloqot vositasi bu...",
+    "correct": "Og‘zaki nutq",
+    "wrong": [
+      "Ichki nutq",
+      "Til",
+      "Yozma nutq"
+    ]
+  },
+  {
+    "q": "Pedagogik muloqot ta’rifini aniqlang.",
+    "correct": "Ta’lim-tarbiyani boshqarish jarayoni",
+    "wrong": [
+      "О‘quvchilar jamoasi bilan munosabat",
+      "Pedagog va о‘quvchilarning о‘zaro birgalikda harakat qilish usuli",
+      "Pedagogik kuzatuvchanlik, tashabbuskorlik bilan bog‘liq bо‘lgan jarayon"
+    ]
+  },
+  {
+    "q": "Shaxs taraqqiyotini harakatga keltiruvchi kuchlarni aniqlang.",
+    "correct": "Ijtimoiy muhit, ta’lim-tarbiya va faoliyatdagi insonning faolligi",
+    "wrong": [
+      "Ijtimoiy munosabat va insonning faoliyatdagi faolligi",
+      "Ijodiy faoliyatda faollik kо‘rsatish",
+      "О‘zaro munosabatlar"
+    ]
+  },
+  {
+    "q": "E’tiqodning ta’riflarini tahlil qiling.",
+    "correct": "Shaxsning о‘z qarashlari, tamoyillari, dunyokarash-lariga mos harakat qilishga undovchi ehtiyojlar tizimi",
+    "wrong": [
+      "Anglanmagan faoliyat motivlari",
+      "Ehtiyojlarning namoyon bо‘lishi",
+      "Shaxs dunyoqarashining о‘ziga xos xususiyatlari"
+    ]
+  },
+  {
+    "q": "Shaxs tuzilishidagi biologik omillarni aniqlang.",
+    "correct": "Irsiyat, miya va nerv tizimi xususiyatlari",
+    "wrong": [
+      "Shaxs shakllanishini harakatga keltiruvchi kuch",
+      "Insonning jismoniy rivojlanishiga xos xususiyatlari",
+      "Taraqqiyogaing о‘ziga xos konuniyatlari"
+    ]
+  },
+  {
+    "q": "Individ-bu...",
+    "correct": "Odamning insonlik jinsiga mansubligi",
+    "wrong": [
+      "Ehtiyojlarni qondirishga harakat qiladigan odam",
+      "Inson psixikasi-ning muhim xususiyati",
+      "О‘z-о‘zini anglagan va о‘ziga baho beradigan odam"
+    ]
+  },
+  {
+    "q": "Kо‘nikma, malakalarning shakllanishi qonunini aniklang?",
+    "correct": "Notekislik qonuni",
+    "wrong": [
+      "Integratsiya qonuni",
+      "Yuksalish, tormozlanish va pasayish qonuni",
+      "Plastiklik qonuni"
+    ]
+  },
+  {
+    "q": "Instinkt bu - …",
+    "correct": "Nasldan-naslga о‘tadigan hatti-harakatlar",
+    "wrong": [
+      "Muhitning ma’lum jarayonlarida reaksiya qilishning murakkab shakli",
+      "Organizmning kо‘zgatuvchi-lar ta’siriga berilishi",
+      "Biologik omillarga orgaiizmning javobi"
+    ]
+  },
+  {
+    "q": "Insoniyatning madaniy tajribasini nasldan naslga qoldirish, uni о‘zlashtirish va sinash vositasini aniqlang.",
+    "correct": "Til",
+    "wrong": [
+      "Mehnat faoliyati",
+      "О‘quv faoliyati",
+      "Ong"
+    ]
+  },
+  {
+    "q": "Faoliyat nima?",
+    "correct": "Odamning tashqi (jismoniy) va ichki (psixik) faolligi",
+    "wrong": [
+      "Bilishga bо‘lgan extiyoj va shu asosda shakllanadigan motivlar",
+      "Maqsadlarimiz mazmuni va uni bajarish usuli",
+      "Kо‘nikma va malakalar jarayonining sodir bо‘lishi"
+    ]
+  },
+  {
+    "q": "Kо‘nikma bu…",
+    "correct": "Faoliyatdagi ish-harakatlarni о‘zlashtirish jarayoni",
+    "wrong": [
+      "Faoliyatda faollik kо‘rsatish",
+      "Ish-harakatlar yig‘indisi",
+      "Avtomatlashgan xarakatlar"
+    ]
+  },
+  {
+    "q": "Muloqotning muhim tomonlarini kо‘rsating.",
+    "correct": "Birgalikda xarakat qilish, idrok kilish va ma’lumotlar almashish",
+    "wrong": [
+      "Suhbatlashish",
+      "Bir-birini tushunish, hissiy munosabat",
+      "Nutq faoliyati"
+    ]
+  },
+  {
+    "q": "Monologik nutq nima?",
+    "correct": "Bir kishining nutqi, fikr almashish jarayonida bir kishi sо‘zlab, boshqalarning uni idrok etishi",
+    "wrong": [
+      "Bir necha suhbatdoshlar о‘rasidagi muloqot",
+      "Suhbatdoshga nasihat qilish, ta’sir kо‘rsatish",
+      "Kishilar orasidagi о‘zaro munosabat"
+    ]
+  },
+  {
+    "q": "Dastlabki psixologik tadqiqot labaratoriyasi qaysi universitet qoshida tashkil qilindi?",
+    "correct": "Leypsig",
+    "wrong": [
+      "Parij",
+      "Oksford",
+      "Lomonosov"
+    ]
+  },
+  {
+    "q": "Muloqot – bu...",
+    "correct": "Kishilarning til yordamda munosabatda bо‘lish, ma’lumotlar almashinish jarayoni",
+    "wrong": [
+      "Insonning amaliy va nazariy faoliyatini tashkil qilish usuli",
+      "Bolalarda aqliy, axloqiy hislarning paydo bо‘lish jarayoni",
+      "E’tiqod, dunyoqarash va ideallarning shakllanish jarayoni"
+    ]
+  },
+  {
+    "q": "Tabiiy tajriba metodini fanga kiritgan olim qaysi qatorda tо‘g‘ri kо‘rsatilgan?",
+    "correct": "A.F.Lazurskiy",
+    "wrong": [
+      "Dj.Moreno",
+      "I.P.Pavlov",
+      "I.M.Sechenov"
+    ]
+  },
+  {
+    "q": "Psixologiya fanini fanlar tizimidagi о‘rni qaysi qatorda kо‘rsatilgan?",
+    "correct": "Oraliq fanlar",
+    "wrong": [
+      "Tabiiy fanlar tarkibi",
+      "Gumanitar fanlar tarkibida",
+      "Aniq fanlar tarkibida"
+    ]
+  },
+  {
+    "q": "Shaxs va jamiyat munosabatlarini о‘rganuvchi psixologiya sohalari qaysi qatorda tо‘g‘ri kо‘rsatilgan?",
+    "correct": "Ijtimoiy psixologiya, shaxs psixologiyasi, din psixologiyasi, instinktiv psixologiya",
+    "wrong": [
+      "Sud psixologiya, ijtimoiy psixologiya, shaxs psixologiyasi, din psixologiyasi",
+      "Harbiy psixologiya, ijtimoiy psixologiya, shaxs psixologiyasi, din psixologiyasi",
+      "Ijtimoiy psixologiya, aviatsiya psixologiya, din psixologiyasi"
+    ]
+  },
+  {
+    "q": "Psixika rivojining umumiy qonuniyati -...",
+    "correct": "Determinizm",
+    "wrong": [
+      "Sistemalilik",
+      "Yaxlitlilik",
+      "Egotsentrizm"
+    ]
+  },
+  {
+    "q": "Predmetlar, rasm, sо‘z va maxsus asboblar yordamida sharoitni sun’iy vujudga keltirish orqali psixik hodisalarning kuchi, tezligi va hajmini qaysi usul orqali bilish mumkin?",
+    "correct": "Laboratoriya eksperimenti",
+    "wrong": [
+      "Tabiiy eksperiment",
+      "Genetik usul orqali",
+      "Pedagogik-psixologik eksperiment"
+    ]
+  },
+  {
+    "q": "Determenizm tamoyilining mohiyati nimadan iborat?",
+    "correct": "Sababiy bog‘lanishdir",
+    "wrong": [
+      "Psixika ichki omillarga bog‘liq",
+      "Psixika yashash sharoiti bilan belgilanadi, sharoit о‘zgaradi",
+      "Psixika mexanik tarzda namoyon bо‘ladi"
+    ]
+  },
+  {
+    "q": "Ong va faoliyatning birligi bu…",
+    "correct": "Ong va faoliyat bir-biriga qarama-qarshi emas, о‘xshash ham emas, ammo ular bir-birini taqozo qiladi",
+    "wrong": [
+      "Ong faoliyat jarayoni va faoliyatni nazorat qiladi",
+      "Ong faoliyatda rivojlanadi va faoliyatning mazmunini belgilaydi",
+      "Faoliyat jarayonida ong rivojlana-di"
+    ]
+  },
+  {
+    "q": "Psixologik test nima?",
+    "correct": "Inson psixikasining sifatlari, taraqqiyot darajasi va qobiliyatlarini aniqlab beradigan standartlashtirilgan usul",
+    "wrong": [
+      "Inson hayotini о‘rganadigan, qobiliyatini rivojlantiradigan maxsus usul",
+      "Psixik jarayonlarni, xususiyatlarni о‘rganadigan usul",
+      "Psixik hodisalar va holatlarni о‘rganadigan usul"
+    ]
+  },
+  {
+    "q": "Tropizm bu -:",
+    "correct": "Biologik omillarga maxsus harakatlar bilan reaksiya qilish",
+    "wrong": [
+      "Tashqi dunyoni sezgilar asosida aks ettirish",
+      "Organizmning ong yordamida boshqarilishi",
+      "Organizmning qо‘zg‘ovchilar ta’siriga moslashuvi"
+    ]
+  },
+  {
+    "q": "Uyushgan va uyushmagan ijtimoiy guruhlardagi shaxslararo о‘zaro tasir jarayonida paydo bо‘ladigan psixologik hodisalarni о‘rganadigan psixologiya sohasi bu........",
+    "correct": "Instinktiv psixologiya",
+    "wrong": [
+      "Shaxs psixologiyasi",
+      "Ijtimoiy psixologiya",
+      "Din psixologiyasi"
+    ]
+  },
+  {
+    "q": "Hayvon va insonning eng muhim farqi nimada?",
+    "correct": "Tafakkur va tilda",
+    "wrong": [
+      "Temperamenti, xarakterida",
+      "Sezgi va irodada",
+      "Yuz va tana tuzilishida"
+    ]
+  },
+  {
+    "q": "Refleks nima?",
+    "correct": "Organizmning tashqi muhit ta’siriga nerv tizimi orqali beradigan javob reaksiyasi",
+    "wrong": [
+      "Bu aks ettirish",
+      "Tirik organizmning javob reaksiyasi",
+      "Bu insonga xos aks ettirish"
+    ]
+  },
+  {
+    "q": "Haqiqatni aks etgirishning muhim shaklini aniqlang.",
+    "correct": "Ongda aks ettirish",
+    "wrong": [
+      "Oynada о‘z fizionomiyasining aks etishi",
+      "Narsalarning suvda aks etishi",
+      "Kimyoviy aks ettirish"
+    ]
+  },
+  {
+    "q": "Subyekt va obyekt tushunchalar tо‘g‘risidagi farq nimada?",
+    "correct": "Subyekt -“men”, obyekt - “men emas”",
+    "wrong": [
+      "Ongning yuksak darajasi bо‘lmish tafakkurda",
+      "Subyekt –narsalar, Obyekt - odam",
+      "Subyekt –“boshqalar”, obyekt-“men”"
+    ]
+  },
+  {
+    "q": "Dunyoni aks ettirish miyaning qaysi qismida sodir bо‘ladi?",
+    "correct": "Miya pо‘stlog‘ida",
+    "wrong": [
+      "Oldingi miyada",
+      "О‘rta miyada",
+      "Uzunchoq miyada"
+    ]
+  },
+  {
+    "q": "Xarakatning intellektual shakli bu...",
+    "correct": "Fahm-farosat bilan bog‘liq bо‘lgan aqlli xarakatlar",
+    "wrong": [
+      "Shartli reflekslar bilan bog‘liq xarakatlar",
+      "Shartsiz reflekslar bilan bog‘liq xarakatlar",
+      "Muhit о‘zgarishlari-ga moslashish"
+    ]
+  },
+  {
+    "q": "Ongning paydo bо‘lish shart-sharoitlarini aniqlang.",
+    "correct": "О‘zaro munosabat va mehnat faoliyati jarayoni",
+    "wrong": [
+      "Ijtimoiy ta’lim-tarbiya jarayoni",
+      "Ijtimoiy munosabatlarga kirishuvi",
+      "Ijtimoiy muhit"
+    ]
+  },
+  {
+    "q": "Ongning rivojlanishi manbai nimada?",
+    "correct": "Ijtimoiy muhit, ta’lim-tarbiya, mehnat, faollik",
+    "wrong": [
+      "Ota-onalarning bolalarga munosabati",
+      "О‘zaro meh-nat va munosabat jarayoni",
+      "Ijtimoiy muhit va ta’lim-tarbiya"
+    ]
+  },
+  {
+    "q": "Intellektual harakatlarning asosini nima tashkil kiladi?",
+    "correct": "Ayrim narsalar о‘rtasidagi murakkab munosabatlarni aks ettirish",
+    "wrong": [
+      "Xotira va tasavvurlarga asoslanish",
+      "Sezish orqali narsalarning ayrim xususiyat-larini aks ettirish",
+      "Ijtimoiy munosabatlarning paydo bо‘lishi"
+    ]
+  },
+  {
+    "q": "Qaysi psixik taraqqiyot bosqichida organizm narsalarning о‘zini emas balki alohida xususiyatlarini aks ettiradi?",
+    "correct": "Sensor bosqich",
+    "wrong": [
+      "Seskanuvchanlik",
+      "Tropizm",
+      "Sezuvchanlik"
+    ]
+  },
+  {
+    "q": "Nerv xujayrasi va uning о‘simtalari ularni qoplovchi pardalar ………… deb ataladi",
+    "correct": "Neyron",
+    "wrong": [
+      "Sinaps",
+      "Akson",
+      "Dendrit"
+    ]
+  },
+  {
+    "q": "Psixika nima?",
+    "correct": "Obyektiv borlikni subyektiv aks ettirish jarayoni",
+    "wrong": [
+      "Narsa va xodisalarning muhim xususiyati",
+      "Psixika bizning sezgilarimiz, fikr va mulohaza-larimiz, kechinma-larimizdir",
+      "Dunyoni umumlashtirib aks ettirish"
+    ]
+  },
+  {
+    "q": "Ong nima?",
+    "correct": "Ong- psixikaning yuksak darajasi bо‘lib, u kishining mehnat faoliyati va о‘zaro munosabatlari jarayoni maxsulidir",
+    "wrong": [
+      "Ong -ijtimoiy muhit mahsuli",
+      "Ong -mehnat faoliyati jarayoni va natijasi",
+      "Ong - insonning о‘z oldiga aniq maqsad kо‘yib, faoliyat kо‘rsatishidir"
+    ]
+  },
+  {
+    "q": "Freydizm nazariyasiga kо‘ra shaxs aktivligining manbai nima?",
+    "correct": "Instinktlar",
+    "wrong": [
+      "Ehtiyoj",
+      "Hoxish",
+      "Qiziqish"
+    ]
+  },
+  {
+    "q": "Psixologiya-ning predmeti xulq - atvor bо‘lishi kerakligi haqidagi fikr qaysi yо‘nalish vakillariga tegishli?",
+    "correct": "Bixeviorizm",
+    "wrong": [
+      "Geshtalt psixologiya",
+      "Assotsiativ psixologiya",
+      "Freydizm"
+    ]
+  },
+  {
+    "q": "Psixologiyaning evolyusion taraqqiyoti qaysi davrni о‘z ichiga oladi?",
+    "correct": "Tirik organizimlar paydo bо‘lgan davrni",
+    "wrong": [
+      "Quldorlik tuzimi davrni",
+      "Odam ongi paydo bо‘lgan davrni",
+      "Ibtidoiy - jamoa davrini"
+    ]
+  },
+  {
+    "q": "“Bosh miya reflekslari” kitobini kim yozgan?",
+    "correct": "A.M.Sechenov",
+    "wrong": [
+      "B.M. Teplov",
+      "Feyxner",
+      "Z.Freyd"
+    ]
+  },
+  {
+    "q": "«Jon qismlarga bо‘linmaydi lekin u faolyatning oziqlanishi, his etishi va harakatga kelishi, aql idrok kabi turlarga oid qobiliyatlarni namoyon qiladi» mazkur fikr kim tomonidan ilgari surilgan?",
+    "correct": "Arastu",
+    "wrong": [
+      "Aflotun",
+      "Fales",
+      "Anaksimen"
+    ]
+  },
+  {
+    "q": "«Ideyalar abadiy va о‘zgarmas mohiyatdir, ularning tabiiy olamidan tashqarida oliy olam mavjud bо‘lib, ularni odam kо‘zi bilan kо‘ra olmaydi» mazkur fikr muallifini toping.",
+    "correct": "Demokrit",
+    "wrong": [
+      "Fales",
+      "Aflotun",
+      "Arastu"
+    ]
+  },
+  {
+    "q": "Jon о‘z mohiyatiga kо‘ra olovsimon uchqundan iboratligini ilgari surgan olim?",
+    "correct": "Geraklit",
+    "wrong": [
+      "Aflotun",
+      "Demokrit",
+      "Arastu"
+    ]
+  },
+  {
+    "q": "Jon о‘z mohiyatiga kо‘ra olovsimon atomdan iboratligini ilgari surgan olimni belgilang.",
+    "correct": "Demokrit",
+    "wrong": [
+      "Aflotun",
+      "Geraklit",
+      "Fales"
+    ]
+  },
+  {
+    "q": "Dualizm talimotining mohiyati nimadan iborat?",
+    "correct": "Moddiy va ruhiy olam tana va psixikasining bir-biriga bog‘liq bо‘lmagan holda mavjud bо‘lib, azaldan karama- qarshi narsalar deb tushuntiradi.",
+    "wrong": [
+      "Jon va tana bir-biriga bog‘liqdir.",
+      "Jon va tana bо‘linmas birlika ega lekin faoliyatlar jarayonida ular bir-birlarini tark etadilar.",
+      "Ideyalar adabiy va о‘zgarmas mohiyatdir."
+    ]
+  },
+  {
+    "q": "Qaysi qatorda dastlabki psixologiya tо‘g‘risidagi ilk tasavvur kо‘rsatilgan?",
+    "correct": "Animizm",
+    "wrong": [
+      "Fetishizm",
+      "Dualizm",
+      "Atomistik nazariya"
+    ]
+  },
+  {
+    "q": "Bilish jarayonlari qaysi qatorda tо‘g‘ri kо‘rsatilgan?",
+    "correct": "Diqqat, sezgi, idrok, xayol, xotira, tafakkur",
+    "wrong": [
+      "Idrok, sezgi, qobiliyat, iroda, tafakkur",
+      "Iroda, xissiyot, tafakkur, iroda, temperament",
+      "Qobiliyat, nutq, xayol, idrok"
+    ]
+  },
+  {
+    "q": "Psixik holatlar tо‘g‘ri berilgan qatorni belgilang.",
+    "correct": "His-tuyg‘ular va iroda",
+    "wrong": [
+      "Qobiliyat, xaraktre, qiziqishlar, ehtiyjlar",
+      "Tafakkur, xayol, nutq, diqqat",
+      "Sezgi, idrok, xotira"
+    ]
+  },
+  {
+    "q": "Qachon psixologiya fani falsafa fanidan mustaqil fan bо‘lib ajralib chikdi?",
+    "correct": "XIX asrda",
+    "wrong": [
+      "XX asr о‘rtasida",
+      "XVII asr oxirida",
+      "XX asr boshida"
+    ]
+  },
+  {
+    "q": "Dunyoda kim birinchi bо‘lib psixoterapevtik usullarni qо‘llagan?",
+    "correct": "Abu Ali ibn Sino",
+    "wrong": [
+      "Abu Rayxon Beruniy",
+      "Abu Nasr Farobiy",
+      "Al-Xorazmiy"
+    ]
+  },
+  {
+    "q": "Psixologiya fani nimani о‘rganadi?",
+    "correct": "Psixik jarayonlar, xodisalar, va holatlarning paydo bо‘lish mexanizmlarini va rivojlanish qonuniyatlarni",
+    "wrong": [
+      "Xayvonot dunyosida psixika paydo bо‘lishining psixologik qonuniyatlarini",
+      "Psixik jarayonlar, dalillar va yuzaga kelish mexanizmlarini va ularning taraqqiyot qonunlarini",
+      "Psixik hayotning filogenetik taraqqiyotini"
+    ]
+  },
+  {
+    "q": "O‘quvchilarda ilmiy shakllantirish nazariyasi hquv materialini qanday bayon qilish usuliga asoslanadi (Davidov V.V)?",
+    "correct": "induktiv-deduktiv",
+    "wrong": [
+      "induktiv",
+      "deduktiv",
+      "hamma javoblar noto‘g‘ri"
+    ]
+  },
+  {
+    "q": "Bolalar qobiliyatining rivojlanishi qanday belgilanadi?",
+    "correct": "qobiliyatning rivojlanishi bolaning o‘z faoliyatida",
+    "wrong": [
+      "oilaning moddiy-ma’naviy sharoitlari, bolalar bog‘chasi va maktabdagi tarbiya bolaning o‘z-o‘zini tarbiyalash bilan",
+      "rolli o‘yinlar bajarilishida",
+      "oilaning moddiy va ma’naviy sharoitlari bilan"
+    ]
+  },
+  {
+    "q": "Ta’limni individuallashtirishning ma’nosi shuki,…",
+    "correct": "u faqat ta’limga tayanadi",
+    "wrong": [
+      "o‘qituvchining psixologik xususiyatlariga tayanadi",
+      "uqituvchining individual-psixologik xususiyatlariga tayanadi",
+      "o‘qituvchining psixofiziologik xususiyatlariga tayanadi"
+    ]
+  },
+  {
+    "q": "Ilmiy qobiliyat –",
+    "correct": "obstrakt, evristik fikrlashning yuksak rivojlangan bhlishini, og‘zaki-mantiqiy xotirani qat’iyat, sabr-toqatni talab etadi.",
+    "wrong": [
+      "tasvirlash, musiqa shaxsning maxsus taraqqiyotning belgilovchi faoliyatidir.",
+      "o‘z navbatida mayda turlarga bo‘linadi.",
+      "ta’limni jismoniy mehnat bilan qo‘shib olib borish"
+    ]
+  }
+]
